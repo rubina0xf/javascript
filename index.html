@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Delicious Pizza</title>
+
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #b83232;
+            color: #fff6f6;
+        }
+
+        .navbar-brand,
+        .nav-link {
+            color: white !important;
+            font-weight: bold;
+        }
+
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+
+        .section {
+            padding: 60px 20px;
+        }
+
+        #home h2,
+        #menu h2,
+        #about h2,
+        #contact h2 {
+            color: #ffffff;
+        }
+
+        .pizza-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #ccc;
+            margin: 30px 0;
+        }
+
+        #footer {
+            background-color: #ffffff;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Back to Top Button */
+        #backToTopBtn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+            display: none;
+            background-color: #ff0015;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #backToTopBtn:hover {
+            background-color: #c70012;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Bootstrap Navbar -->
+    <nav class="navbar navbar-expand-lg" style="background-color: #ff0015;">
+        <div class="container">
+            <a class="navbar-brand" href="#">Delicious Pizza</a>
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section text-center container">
+        <h2>Welcome to Delicious Pizza!</h2>
+        <p>Freshly baked, cheesy, and made with love. Your favorite pizza place!</p>
+        <img src="https://assets.surlatable.com/m/15a89c2d9c6c1345/72_dpi_webp-REC-283110_Pizza.jpg"
+            class="pizza-image" alt="Pizza">
+    </section>
+
+    <hr>
+
+    <!-- Menu Section with Bootstrap Cards -->
+    <section id="menu" class="section container">
+        <h2 class="text-center mb-4">Our Menu</h2>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-2 g-4">
+            <div class="col">
+                <div class="card h-100 shadow-sm border-danger">
+                    <div class="card-body">
+                        <h5 class="card-title text-danger">Margherita</h5>
+                        <p class="card-text">Tomato, mozzarella, and basil.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm border-danger">
+                    <div class="card-body">
+                        <h5 class="card-title text-danger">Pepperoni</h5>
+                        <p class="card-text">Tomato, mozzarella, and pepperoni slices.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm border-danger">
+                    <div class="card-body">
+                        <h5 class="card-title text-danger">Veggie</h5>
+                        <p class="card-text">Peppers, olives, mushrooms, and onions.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow-sm border-danger">
+                    <div class="card-body">
+                        <h5 class="card-title text-danger">BBQ Chicken</h5>
+                        <p class="card-text">Chicken, BBQ sauce, and red onions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+    <!-- About Section -->
+    <section id="about" class="section container">
+        <h2>About Us</h2>
+        <p>We’ve been serving delicious, handmade pizza since 1999. At Delicious Pizza, quality ingredients and customer
+            satisfaction are our top priorities.</p>
+    </section>
+    <hr>
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+        <h2>Contact Us</h2>
+        <div class="contact-info">
+            <p><strong>Address:</strong> 123 Pizza Street, Flavor Town</p>
+            <p><strong>Phone:</strong> (123) 456-7890</p>
+            <p><strong>Email:</strong> contact@deliciouspizza.com</p>
+        </div>
+    </section>
+    <hr>
+    <!-- Footer -->
+    <footer id="footer">
+        <p>&copy; 2025 Delicious Pizza. All rights reserved.</p>
+    </footer>
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" title="Back to top">↑ Top</button>
+
+    <!-- Bootstrap JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script>
+        // Show alert when pizza image loads
+        document.querySelector('.pizza-image').addEventListener('load', () => {
+            console.log("Pizza image loaded successfully!");
+        });
+        // Back to Top Button Logic
+        const backToTopBtn = document.getElementById("backToTopBtn");
+
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 200) {
+                backToTopBtn.style.display = "block";
+            } else {
+                backToTopBtn.style.display = "none";
+            }
+        });
+        backToTopBtn.addEventListener("click", () => {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+        // Collapse navbar on mobile after clicking a link
+        const navLinks = document.querySelectorAll('.nav-link');
+        const navbarCollapse = document.querySelector('.navbar-collapse');
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (navbarCollapse.classList.contains('show')) {
+                    new bootstrap.Collapse(navbarCollapse).toggle();
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+<div class="mx-auto p-2" style="width: 200px;">
+  Centered element
+</div>
+
+<p class="text-lowercase">Lowercased text.</p>
+<p class="text-uppercase">Uppercased text.</p>
+<p class="text-capitalize">CapiTaliZed text.</p>
+
+<p class="text-primary">.text-primary</p>
+<p class="text-primary-emphasis">.text-primary-emphasis</p>
+<p class="text-secondary">.text-secondary</p>
+<p class="text-secondary-emphasis">.text-secondary-emphasis</p>
